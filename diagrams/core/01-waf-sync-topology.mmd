@@ -1,0 +1,22 @@
+flowchart TB
+    subgraph SourceRules["Canonical WAF Policy Rules"]
+        Rules["waf-rules/*.yaml"]
+        CLI["wafctl.cli"]
+        Ledger["WafAuditLedger"]
+        Rules --> CLI
+        CLI --> Ledger
+    end
+
+    subgraph Providers["Target Cloud WAF Providers"]
+        AWS["aws-waf (generated/aws-waf/)"]
+        Azure["azure-waf (generated/azure-waf/)"]
+        GCP["gcp-armor (generated/gcp-armor/)"]
+        CLI --> AWS
+        CLI --> Azure
+        CLI --> GCP
+    end
+
+    subgraph Matrix["Unified Reporting"]
+        Csv["generated/unified-reports/waf-sync-matrix.csv"]
+        CLI --> Csv
+    end

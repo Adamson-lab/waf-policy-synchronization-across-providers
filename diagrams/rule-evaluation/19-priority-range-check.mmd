@@ -1,0 +1,4 @@
+flowchart LR
+    Prio["priority"] --> Bounds{"1 <= prio <= 10000?"}
+    Bounds -->|Yes| Ok["Valid Priority"]
+    Bounds -->|No| Err["Error"]

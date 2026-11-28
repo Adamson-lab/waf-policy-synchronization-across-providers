@@ -1,0 +1,4 @@
+flowchart TB
+    P1["providers/aws-waf/adapter.yaml"] --> Sync["Sync Pipeline"]
+    P2["providers/azure-waf/adapter.yaml"] --> Sync
+    P3["providers/gcp-armor/adapter.yaml"] --> Sync

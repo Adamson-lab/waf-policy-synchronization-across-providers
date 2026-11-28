@@ -1,0 +1,14 @@
+{
+  "category": "BOT_CONTROL",
+  "log_payloads": false,
+  "mode": "CHALLENGE",
+  "owner_team": "platform-sec",
+  "policy_id": "waf-bot-003",
+  "posture_tags": [
+    "sync_enabled"
+  ],
+  "priority": 300,
+  "provider": "gcp-armor",
+  "sensitivity": 3,
+  "sync_enabled": true
+}

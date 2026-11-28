@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Unified Multi-Cloud WAF Policy Rule",
+  "type": "object",
+  "required": [
+    "policy_id",
+    "provider",
+    "priority",
+    "mode",
+    "category",
+    "sensitivity",
+    "log_payloads",
+    "sync_enabled",
+    "owner_team"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "policy_id": { "type": "string", "minLength": 4, "maxLength": 64 },
+    "provider": { "enum": ["aws-waf", "azure-waf", "gcp-armor"] },
+    "priority": { "type": "integer", "minimum": 1, "maximum": 10000 },
+    "mode": { "enum": ["BLOCK", "COUNT", "CHALLENGE"] },
+    "category": { "enum": ["SQLI", "XSS", "BOT_CONTROL", "RATE_LIMIT"] },
+    "sensitivity": { "type": "integer", "minimum": 1, "maximum": 5 },
+    "log_payloads": { "type": "boolean" },
+    "sync_enabled": { "type": "boolean" },
+    "owner_team": { "type": "string", "minLength": 2, "maxLength": 64 }
+  }
+}

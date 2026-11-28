@@ -1,0 +1,4 @@
+flowchart LR
+    Flags["log_payloads, sync_enabled"] --> TypeCheck{"type(x) is bool?"}
+    TypeCheck -->|Yes| Ok["Valid Boolean"]
+    TypeCheck -->|No| Err["Error"]

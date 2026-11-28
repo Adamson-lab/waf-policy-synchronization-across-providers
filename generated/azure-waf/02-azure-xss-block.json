@@ -1,0 +1,16 @@
+{
+  "category": "XSS",
+  "log_payloads": true,
+  "mode": "BLOCK",
+  "owner_team": "appsec-edge",
+  "policy_id": "waf-xss-002",
+  "posture_tags": [
+    "sync_enabled",
+    "payload_logging",
+    "high_sensitivity"
+  ],
+  "priority": 200,
+  "provider": "azure-waf",
+  "sensitivity": 4,
+  "sync_enabled": true
+}

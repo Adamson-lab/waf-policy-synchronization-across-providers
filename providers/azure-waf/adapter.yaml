@@ -1,0 +1,3 @@
+provider_id: azure-waf
+scope: APPLICATION_GATEWAY_AND_FRONT_DOOR
+default_action: Prevention

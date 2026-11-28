@@ -1,0 +1,4 @@
+flowchart TB
+    Mode["mode"] --> Check{"In BLOCK, COUNT, CHALLENGE?"}
+    Check -->|Yes| Valid["Valid Mode"]
+    Check -->|No| Err["Error"]

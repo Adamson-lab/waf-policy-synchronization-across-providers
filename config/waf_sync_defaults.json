@@ -1,0 +1,9 @@
+{
+  "allowed_providers": ["aws-waf", "azure-waf", "gcp-armor"],
+  "allowed_modes": ["BLOCK", "COUNT", "CHALLENGE"],
+  "allowed_categories": ["SQLI", "XSS", "BOT_CONTROL", "RATE_LIMIT"],
+  "min_priority": 1,
+  "max_priority": 10000,
+  "min_sensitivity": 1,
+  "max_sensitivity": 5
+}

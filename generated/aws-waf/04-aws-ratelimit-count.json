@@ -1,0 +1,14 @@
+{
+  "category": "RATE_LIMIT",
+  "log_payloads": false,
+  "mode": "COUNT",
+  "owner_team": "platform-sec",
+  "policy_id": "waf-rl-004",
+  "posture_tags": [
+    "sync_paused"
+  ],
+  "priority": 400,
+  "provider": "aws-waf",
+  "sensitivity": 2,
+  "sync_enabled": false
+}

@@ -1,0 +1,3 @@
+flowchart LR
+    Payload["Rule Payload"] --> Dump["json.dumps(sort_keys=True)"]
+    Dump --> File["generated/<provider>/*.json"]

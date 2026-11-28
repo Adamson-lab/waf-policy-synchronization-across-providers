@@ -1,0 +1,16 @@
+{
+  "category": "SQLI",
+  "log_payloads": true,
+  "mode": "BLOCK",
+  "owner_team": "appsec-edge",
+  "policy_id": "waf-sqli-001",
+  "posture_tags": [
+    "sync_enabled",
+    "payload_logging",
+    "high_sensitivity"
+  ],
+  "priority": 100,
+  "provider": "aws-waf",
+  "sensitivity": 4,
+  "sync_enabled": true
+}

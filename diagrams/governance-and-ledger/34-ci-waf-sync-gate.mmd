@@ -1,0 +1,5 @@
+flowchart LR
+    PR["Pull Request"] --> Doc["doctor.py"]
+    Doc --> Val["wafctl.cli validate"]
+    Val --> Comp["wafctl.cli compile"]
+    Comp --> Unit["unittest suite"]

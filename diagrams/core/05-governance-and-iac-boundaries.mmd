@@ -1,0 +1,23 @@
+flowchart TB
+    subgraph GovernancePlane["Config, Schema, and Policy"]
+        Cfg["config/waf_sync_defaults.json"]
+        Schema["schema/waf_policy_rule.schema.json"]
+        Doc["scripts/doctor.py"]
+        Rego["policies/waf_sync.rego"]
+    end
+
+    subgraph TerraformPlane["Terraform Modules and Stack"]
+        M1["infra/modules/aws-waf-sync"]
+        M2["infra/modules/azure-waf-sync"]
+        M3["infra/modules/gcp-armor-sync"]
+        M4["infra/modules/sync-audit-lake"]
+        Stack["infra/stacks/multi-cloud-waf-sync"]
+        M1 --> Stack
+        M2 --> Stack
+        M3 --> Stack
+        M4 --> Stack
+    end
+
+    Doc --> Cfg
+    Doc --> Schema
+    Rego -.->|"Policy rule reference"| M1

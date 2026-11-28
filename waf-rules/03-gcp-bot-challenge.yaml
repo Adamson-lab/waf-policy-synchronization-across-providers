@@ -1,0 +1,9 @@
+policy_id: waf-bot-003
+provider: gcp-armor
+priority: 300
+mode: CHALLENGE
+category: BOT_CONTROL
+sensitivity: 3
+log_payloads: false
+sync_enabled: true
+owner_team: platform-sec

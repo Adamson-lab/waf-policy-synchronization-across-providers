@@ -1,0 +1,3 @@
+provider_id: gcp-armor
+scope: GLOBAL_EXTERNAL_HTTP_LB
+default_action: DENY_403

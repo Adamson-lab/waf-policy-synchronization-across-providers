@@ -1,0 +1,9 @@
+policy_id: waf-sqli-001
+provider: aws-waf
+priority: 100
+mode: BLOCK
+category: SQLI
+sensitivity: 4
+log_payloads: true
+sync_enabled: true
+owner_team: appsec-edge

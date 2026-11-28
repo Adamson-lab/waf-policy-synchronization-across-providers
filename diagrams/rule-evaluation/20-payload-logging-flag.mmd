@@ -1,0 +1,4 @@
+flowchart LR
+    Log["log_payloads"] --> Check{"true?"}
+    Check -->|Yes| Tag["payload_logging"]
+    Check -->|No| Skip["No Payload Log Tag"]

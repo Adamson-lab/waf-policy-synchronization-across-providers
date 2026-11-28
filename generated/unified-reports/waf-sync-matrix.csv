@@ -1,0 +1,5 @@
+policy_id,provider,priority,mode,category,sensitivity,log_payloads,sync_enabled,owner_team,posture_tags
+waf-sqli-001,aws-waf,100,BLOCK,SQLI,4,True,True,appsec-edge,sync_enabled|payload_logging|high_sensitivity
+waf-xss-002,azure-waf,200,BLOCK,XSS,4,True,True,appsec-edge,sync_enabled|payload_logging|high_sensitivity
+waf-bot-003,gcp-armor,300,CHALLENGE,BOT_CONTROL,3,False,True,platform-sec,sync_enabled
+waf-rl-004,aws-waf,400,COUNT,RATE_LIMIT,2,False,False,platform-sec,sync_paused

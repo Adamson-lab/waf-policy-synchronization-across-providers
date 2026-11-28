@@ -1,0 +1,9 @@
+policy_id: waf-rl-004
+provider: aws-waf
+priority: 400
+mode: COUNT
+category: RATE_LIMIT
+sensitivity: 2
+log_payloads: false
+sync_enabled: false
+owner_team: platform-sec

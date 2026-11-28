@@ -1,0 +1,4 @@
+flowchart LR
+    Flag["sync_enabled"] --> Check{"true?"}
+    Check -->|Yes| Tag1["sync_enabled"]
+    Check -->|No| Tag2["sync_paused"]

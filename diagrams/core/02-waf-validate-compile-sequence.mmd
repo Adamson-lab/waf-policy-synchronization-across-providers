@@ -1,0 +1,16 @@
+sequenceDiagram
+    autonumber
+    participant Eng as Engineer or CI
+    participant CLI as wafctl.cli
+    participant Ledger as WafAuditLedger
+    participant Gen as generated/
+
+    Eng->>CLI: validate waf-rules/*.yaml
+    alt Invalid provider, mode, category, priority, sensitivity, or booleans
+        CLI-->>Eng: exit 1 with validation errors
+    else Valid multi-cloud WAF rules
+        CLI->>Gen: write sorted provider JSON & waf-sync-matrix.csv
+        CLI->>Ledger: append(compiled_waf_rule)
+        Ledger-->>CLI: verified entry_hash
+        CLI-->>Eng: exit 0 with compilation summary
+    end

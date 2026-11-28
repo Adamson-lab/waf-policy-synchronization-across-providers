@@ -1,0 +1,8 @@
+stateDiagram-v2
+    [*] --> Authored
+    Authored --> Validated: validate_waf_rule() ok
+    Authored --> Rejected: schema or bounds check fails
+    Validated --> Compiled: compile_waf_rules() writes JSON & CSV
+    Compiled --> Audited: WafAuditLedger.verify() ok
+    Rejected --> [*]
+    Audited --> [*]

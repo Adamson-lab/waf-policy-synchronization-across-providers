@@ -1,0 +1,5 @@
+flowchart LR
+    Script["scripts/collect_evidence.py"] --> Val["validate"]
+    Val --> Comp["compile"]
+    Comp --> Test["unittest"]
+    Test --> Ev["evidence/latest-waf-sync-run.json"]

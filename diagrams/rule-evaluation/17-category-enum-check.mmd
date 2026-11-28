@@ -1,0 +1,4 @@
+flowchart TB
+    Cat["category"] --> Check{"In SQLI, XSS, BOT_CONTROL, RATE_LIMIT?"}
+    Check -->|Yes| Valid["Valid Category"]
+    Check -->|No| Err["Error"]

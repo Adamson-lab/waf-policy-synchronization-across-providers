@@ -1,0 +1,5 @@
+flowchart LR
+    Sens["sensitivity"] --> Bounds{"1 <= sens <= 5?"}
+    Bounds -->|Yes| CheckHigh{"sens >= 4?"}
+    CheckHigh -->|Yes| HighTag["high_sensitivity"]
+    CheckHigh -->|No| Std["Standard"]

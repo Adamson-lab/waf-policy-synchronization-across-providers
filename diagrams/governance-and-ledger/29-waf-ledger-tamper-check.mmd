@@ -1,0 +1,3 @@
+flowchart LR
+    Mutate["Tamper seq or hash"] --> Verify["WafAuditLedger.verify()"]
+    Verify --> Fail["Returns (False, reason)"]

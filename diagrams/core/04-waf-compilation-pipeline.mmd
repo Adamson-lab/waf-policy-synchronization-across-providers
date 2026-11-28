@@ -1,0 +1,8 @@
+flowchart LR
+    Yaml["waf-rules/*.yaml"] --> Parser["parse_waf_yaml"]
+    Parser --> Validator["validate_waf_rule"]
+    Validator --> Posture["evaluate_waf_posture"]
+    Posture --> Compiler["compile_waf_rules"]
+    Compiler --> ProvJson["generated/<provider>/*.json"]
+    Compiler --> Csv["generated/unified-reports/waf-sync-matrix.csv"]
+    Compiler --> Ledger["WafAuditLedger"]

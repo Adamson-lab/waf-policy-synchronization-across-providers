@@ -1,0 +1,3 @@
+provider_id: aws-waf
+scope: REGIONAL_AND_CLOUDFRONT
+default_action: BLOCK

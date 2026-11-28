@@ -1,0 +1,3 @@
+flowchart LR
+    Source["waf-rules/*.yaml"] --> Compiled["generated/<provider>/*.json"]
+    Compiled --> Matrix["waf-sync-matrix.csv"]
